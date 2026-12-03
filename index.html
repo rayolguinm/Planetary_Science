@@ -2302,8 +2302,8 @@ W.arch=function(root){
 W.docs=function(root){
   var m=$('.mount',root),PDF=window.__DOC_PDF||{};
   var D=[{k:'Proposal poster',t:'RAY 3D: A Europa Orbiter and Lander Mission Concept',d:'Mission proposal, October 2026',f:'proposal',n:1,pdf:'RAY3D_Mission_Proposal.pdf'},
-         {k:'Final paper',t:'RAY 3D: A Proposed Mission to Map and Sample Europa’s Ice',d:'Final paper, December 2026',f:'final',n:7,pdf:'RAY3D_Final_Paper.pdf'},
-         {k:'Outline',t:'RAY 3D Europa Mission Paper Outline',d:'Signature assignment outline',f:'outline',n:4,pdf:'RAY3D_Outline.pdf'}];
+         {k:'Outline',t:'RAY 3D Europa Mission Paper Outline',d:'Signature assignment outline',f:'outline',n:4,pdf:'RAY3D_Outline.pdf'},
+         {k:'Final paper',t:'RAY 3D: A Proposed Mission to Map and Sample Europa’s Ice',d:'Final paper, December 2026',f:'final',n:7,pdf:'RAY3D_Final_Paper.pdf'}];
   var cur=0,page=1;
   segment(m,'Document',D.map(function(d){return d.k}),0,function(i){cur=i;page=1;draw()});
   var meta=el('div',{class:'doc-meta'},null,m),view=el('div',{class:'doc-view'},null,m);
