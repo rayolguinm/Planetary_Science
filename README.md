@@ -16,7 +16,7 @@ An interactive web portfolio of five research essays and one original mission co
 | Essay 03 | Robotic vs. Human Exploration |
 | Essay 04 | The Greenhouse Effect on Earth and Venus |
 | Essay 05 | Water or Lava? (three Martian water claims tested) |
-| Mission | RAY 3D Europa flyby and lander concept, with the original proposal poster, final paper and graded outline viewable page by page and downloadable as PDF |
+| Mission | RAY 3D Europa flyby and lander concept, with the original proposal poster, final paper and outline viewable page by page and downloadable as PDF |
 | Conclusion | What I learned, one lesson per piece |
 | Vocabulary | 44 searchable technical terms linked to the pieces that use them |
 
