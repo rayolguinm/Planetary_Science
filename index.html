@@ -471,6 +471,12 @@ summary:hover::after{color:var(--ink)}
 .logo-hero{width:clamp(120px,14vw,168px);height:auto;border-radius:50%;display:block;margin-bottom:22px;box-shadow:0 0 34px rgba(90,150,240,.28)}
 footer .logo-foot{width:76px;height:76px;border-radius:50%;flex:none}
 
+.pitch{margin:0 0 clamp(26px,4vw,44px);max-width:56rem;display:flex;flex-direction:column;gap:12px}
+.pitch-head{display:flex;flex-direction:column;gap:4px}
+.pitch-head h3{font-size:22px;line-height:1.15;letter-spacing:-.035em;margin:0}
+.pitch video{width:100%;height:auto;display:block;background:#000;border-radius:3px;border-top:2px solid var(--accent)}
+.pitch figcaption{font-size:13.5px;line-height:1.5;color:var(--ink-2)}
+
 /* conclusion and vocabulary */
 .lessons{list-style:none;margin:clamp(22px,3vw,36px) 0;padding:0;max-width:56rem;border-top:1px solid var(--ink)}
 .lessons a{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:8px 16px;padding:20px 0;border-bottom:1px solid var(--rule);text-decoration:none;align-items:baseline}
@@ -1181,6 +1187,18 @@ footer a{color:#C9D0DC}
       <p class="bb-text">Radiometry and Altimetry of Europa&rsquo;s Icy Surface in 3D. The vertical axis stands for altimetry, the twin helices for the thermal and visible channels measured together, and the cratered horizon for the ice the lander will sample.</p>
       <p class="bb-credit">Logo concept and creative direction: Raymundo &quot;R@y&quot; Olguin</p>
     </figcaption>
+  </figure>
+
+  <figure class="pitch">
+    <div class="pitch-head">
+      <p class="mono"><b>Mission pitch</b> &middot; recorded presentation &middot; 6 min 30 s</p>
+      <h3>RAY 3D: Closing Europa&rsquo;s Meter-to-Centimeter Measurement Gap</h3>
+    </div>
+    <video controls playsinline preload="metadata" poster="media/RAY3D_Mission_Pitch_poster.jpg" width="1080" height="608">
+      <source src="media/RAY3D_Mission_Pitch.mp4" type="video/mp4">
+      Your browser cannot play this video.
+    </video>
+    <figcaption>Recorded mission pitch presented by Raymundo &quot;R@y&quot; Olguin, walking through the target, the three science goals, the instruments and the mission plan.</figcaption>
   </figure>
 
   <div class="bench story" data-widget="story" data-story="mission">

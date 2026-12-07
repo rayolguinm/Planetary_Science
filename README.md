@@ -16,7 +16,7 @@ An interactive web portfolio of five research essays and one original mission co
 | Essay 03 | Robotic vs. Human Exploration |
 | Essay 04 | The Greenhouse Effect on Earth and Venus |
 | Essay 05 | Water or Lava? (three Martian water claims tested) |
-| Mission | RAY 3D Europa flyby and lander concept, with the original proposal poster, final paper and outline viewable page by page and downloadable as PDF |
+| Mission | RAY 3D Europa flyby and lander concept, with the recorded 6.5-minute mission pitch video and the original proposal poster, final paper and outline viewable page by page and downloadable as PDF |
 | Conclusion | What I learned, one lesson per piece |
 | Vocabulary | 44 searchable technical terms linked to the pieces that use them |
 
@@ -31,6 +31,7 @@ ASTR-PTYS-206-Portfolio/
 ├── README.md         This file
 ├── img/              Essay figures, RAY 3D logo, favicons, social preview image
 ├── docs/             Mission documents: three PDFs and their page images (pg-*.jpg)
+├── media/            RAY 3D mission pitch video (MP4, H.264, 20 MB) and its poster frame
 └── katex/            KaTeX 0.16 math renderer (katex.min.js, katex.min.css, fonts/)
 ```
 
@@ -56,6 +57,7 @@ Link previews on LinkedIn, X and Facebook require an absolute image URL. After p
 ## Updating content
 
 - **Text:** edit `index.html` directly. Each essay is an `<article class="piece" data-route="essay-N">` block.
+- **Pitch video:** replace `media/RAY3D_Mission_Pitch.mp4`. Keep it under 25 MB so it can be uploaded through the GitHub website (larger files need git, up to 100 MB). Encode as MP4 with H.264 video and AAC audio so every browser can play it.
 - **Mission documents:** replace the PDF in `docs/` and its page images `docs/pg-<name>-<page>.jpg` (rendered at 150 dpi). If the page count changes, update `n:` for that document in the `W.docs` function inside `index.html`.
 
 ## Credits
